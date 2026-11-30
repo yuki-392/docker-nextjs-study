@@ -92,7 +92,6 @@ healthcheckとdepends_onを組み合わせ、PostgreSQLが接続を受け付け�
 事前にDockerをインストールしてください。
 
 ```bash
-cp .env.example .env
 docker compose up -d --build
 ```
 
